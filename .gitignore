@@ -12,3 +12,5 @@ results/*
 # HF caches if redirected locally
 .cache/
 docs/*recap*.txt
+paper/main.tex
+paper/references.bib

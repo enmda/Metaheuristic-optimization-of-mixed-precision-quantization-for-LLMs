@@ -19,3 +19,7 @@ quant:
   skip: [lm_head]       # tied to the input embedding -> keep fp16
 
 seed: 42
+
+search:
+  budget: 3.5           # max average bits per quantizable weight (incl. scale/zero overhead)
+  n_evals: 100          # distinct evaluations per method (equal cost for fair comparison)
